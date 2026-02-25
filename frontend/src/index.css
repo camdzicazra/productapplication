@@ -1,0 +1,22 @@
+/* src/index.css */
+
+:root {
+  background-color: #ffffff;
+  color: #333333;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%; 
+  width: 100%;
+}
+
+#root {
+  width: 100%;
+  min-height: 100%;
+}
